@@ -1,0 +1,318 @@
+{
+  "main": {
+    "id": "321f2a495177037d",
+    "type": "split",
+    "children": [
+      {
+        "id": "41ba0ed62750f3d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b12f279ae947c8ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "math/class-2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "class-2"
+            }
+          },
+          {
+            "id": "ef04c7c8e0144d04",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "philisophie/class-1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "class-1"
+            }
+          },
+          {
+            "id": "8918627393dcf6bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "french/analyse-litteraire.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "analyse-litteraire"
+            }
+          },
+          {
+            "id": "33b99d5d4c33c11c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "philisophie/class-2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "class-2"
+            }
+          },
+          {
+            "id": "82f6862809318ad3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "math/formules.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "formules"
+            }
+          },
+          {
+            "id": "8cb5910215733c70",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Math-exemple.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Math-exemple.excalidraw"
+            }
+          },
+          {
+            "id": "a307590fe4695695",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "french/analyse-litteraire.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "analyse-litteraire"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7f5e85aa492cdc76",
+    "type": "split",
+    "children": [
+      {
+        "id": "f922c0813a0ab39b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9a1dbb6d54a7742",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e6c2887e029c49d3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "path:",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0df50c5c02cb25d0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9c8cd6ec302cde78",
+    "type": "split",
+    "children": [
+      {
+        "id": "724c51a903549b66",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "52cd551e0fdbfc73",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "math/homework.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for homework"
+            }
+          },
+          {
+            "id": "4eacb901f5d93db3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "math/homework.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from homework"
+            }
+          },
+          {
+            "id": "fc4d0ccf3e59c760",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f5ca414a14760f6a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "math/homework.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of homework"
+            }
+          },
+          {
+            "id": "a0a36a9d8a2e20e2",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "math/formules.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          },
+          {
+            "id": "185be1c96964ddda",
+            "type": "leaf",
+            "state": {
+              "type": "mermaid-toolbar-view",
+              "state": {},
+              "icon": "trident-custom",
+              "title": "Mermaid Toolbar"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "markdown-importer:Open format converter": false,
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "mermaid-tools:Open Mermaid Toolbar": false
+    }
+  },
+  "active": "a307590fe4695695",
+  "lastOpenFiles": [
+    "math/table-of-content.md",
+    "math/homework.md",
+    "math/formules.md",
+    "math/exel.md",
+    "Excalidraw/Drawing 2025-09-02 09.27.01.excalidraw.md",
+    "math/class-2.md",
+    "Excalidraw/Math-exemple.excalidraw.md",
+    "math/definitons.md",
+    "philisophie/class-3.md",
+    "philisophie/class-2.md",
+    "philisophie/class-1.md",
+    "philisophie/class-0.md",
+    "Excalidraw/Drawing 2025-08-19 08.40.09.excalidraw.md",
+    "french/analyse-litteraire.md",
+    "french/class-1.md",
+    "french/class-0.md",
+    "subject.md",
+    "Untitled/satisfactory.md",
+    "Untitled/Untitled.md",
+    "Excalidraw/Drawing 2025-08-22 10.04.36.excalidraw.md",
+    "math/Untitled.canvas",
+    "math/class-0.md",
+    "Untitled 1.md",
+    "Untitled 1",
+    "math.md",
+    "Untitled",
+    "Excalidraw",
+    "Untitled.md",
+    "philisophie",
+    "security",
+    "programming",
+    "math",
+    "french",
+    "Welcome.md"
+  ]
+}

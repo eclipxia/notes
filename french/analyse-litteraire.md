@@ -1,0 +1,45 @@
+
+## Thème:
+Nature tristesse mort enfance amour guerre enfance 
+
+## Champ lexical:
+ ensemble de mots se rapportant à un même thème, a une même idée 
+
+## Procéder:
+
+- ~={purple}L'énumération=~ : mots ou groupes de grammaticaux, généralement de même classe, qui se suivent
+
+- ~={purple}L'accumulation=~ : importante énumération de mots, de groupes de mots ou de phrases syntaxiques (5 élément)
+
+- ~={purple}Comparaison=~: Rapproche deux éléments ayant une ou des caractéristiques communes à l'aide d'un terme comparatif (comme, tel, semblable à, pareil à, etc) 
+
+- ~={purple}Métaphore=~: Rapproche deux éléments ayant une ou des caractéristiques communes sans avoir recours à un terme comparatif et sans nécessairement nommer l'élément qui est comparé à celui qui est nommé 
+
+- ~={purple}Répétition=~: Répétition du même mot et du même groupe de mots
+
+- ~={purple}Anaphore=~: Répétition en début de phrase
+
+- ~={purple}**Personnification**=~: Attribue des actions ou des caractéristiques humaines à un objet inanimé, à une idée ou à un animal
+
+- ~={purple}Métonymie=~: Consiste à remplacer un mot par une autre qui entretient avec le premier un rapport de logique (p.21)
+- 
+## La ponctuation:
+- ~={purple}Le point d'interrogation=~: S'il n'indique souvent qu'une simple question, il peut aussi parfois indiquer la confusion, le questionnement, l'angoisse.
+
+- ~={purple} Le point d'exclamation=~: 
+
+L'énonciation:
+	Le context que l'oeuvre a été écrit, qui est le narrateur, a qui s'adresse le text
+
+## Les étapes vers une analyse littéraire réussie:
+1. Avant d'entreprendre 
+
+	1. Lourd, vocabulaire péjorative, anaphore
+	2. Toi qui est répété 
+	3. Remettre en question la personne qui il parle 
+
+
+Atmosphère: dépressif l'anaphore et la conotation met l'emphase sur l'état mental du narateur
+Il s'adresse a son ex
+Les fenêre endormie (métaphore )
+Champ lexical de la ville

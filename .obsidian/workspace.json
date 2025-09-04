@@ -8,103 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b12f279ae947c8ad",
+            "id": "cd7bfaaacc2d34ea",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "math/class-2.md",
+                "file": "philisophie/class-4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "class-2"
-            }
-          },
-          {
-            "id": "ef04c7c8e0144d04",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "philisophie/class-1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "class-1"
-            }
-          },
-          {
-            "id": "8918627393dcf6bb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "french/analyse-litteraire.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "analyse-litteraire"
-            }
-          },
-          {
-            "id": "33b99d5d4c33c11c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "philisophie/class-2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "class-2"
-            }
-          },
-          {
-            "id": "82f6862809318ad3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "math/formules.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "formules"
-            }
-          },
-          {
-            "id": "8cb5910215733c70",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Math-exemple.excalidraw.md"
-              },
-              "icon": "lucide-ghost",
-              "title": "excalidraw"
-            }
-          },
-          {
-            "id": "a307590fe4695695",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "french/analyse-litteraire.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "analyse-litteraire"
+              "title": "class-4"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -273,30 +190,34 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "a307590fe4695695",
+  "active": "cd7bfaaacc2d34ea",
   "lastOpenFiles": [
-    "math/table-of-content.md",
-    "math/homework.md",
-    "math/formules.md",
-    "math/exel.md",
-    "Excalidraw/Drawing 2025-09-02 09.27.01.excalidraw.md",
-    "math/class-2.md",
-    "Excalidraw/Math-exemple.excalidraw.md",
-    "math/definitons.md",
     "philisophie/class-3.md",
     "philisophie/class-2.md",
     "philisophie/class-1.md",
+    "math/definitons.md",
+    "math/class-2.md",
     "philisophie/class-0.md",
-    "Excalidraw/Drawing 2025-08-19 08.40.09.excalidraw.md",
+    "math/formules.md",
     "french/analyse-litteraire.md",
-    "french/class-1.md",
-    "french/class-0.md",
-    "subject.md",
-    "Untitled/satisfactory.md",
+    "Excalidraw/Math-exemple.excalidraw.md",
     "Untitled/Untitled.md",
+    "subject.md",
+    "math/Untitled.md",
+    "philisophie/class-4.md",
+    "french/class-1.md",
+    "math/table-of-content.md",
+    "math/homework.md",
+    "math/exel.md",
+    "Excalidraw/Drawing 2025-09-02 09.27.01.excalidraw.md",
+    "Excalidraw/Drawing 2025-08-19 08.40.09.excalidraw.md",
+    "french/class-0.md",
+    "Untitled/satisfactory.md",
     "Excalidraw/Drawing 2025-08-22 10.04.36.excalidraw.md",
     "math/Untitled.canvas",
     "math/class-0.md",
@@ -310,7 +231,6 @@
     "security",
     "programming",
     "math",
-    "french",
-    "Welcome.md"
+    "french"
   ]
 }

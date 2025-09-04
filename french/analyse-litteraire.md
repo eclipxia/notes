@@ -38,8 +38,10 @@ L'énonciation:
 	2. Toi qui est répété 
 	3. Remettre en question la personne qui il parle 
 
-
-Atmosphère: dépressif l'anaphore et la conotation met l'emphase sur l'état mental du narateur
-Il s'adresse a son ex
-Les fenêre endormie (métaphore )
-Champ lexical de la ville
+Hyperbole:
+- Il s'agit d'une exagération. Elle est caractérisée par l'emploi de termes excessifs
+Antithèse:
+- Oppose deux mots ou deux groupes de mots qui renvoient à des réalités opposées ces idées opposées doivent se retrouver dasn une même phrase ou dans des phrase 
+Oxymore: 
+- Consiste à aller deux mots ayant un sens contradictoire. Ces deux mots proviennent généralement de classes différentes. 
+Euphémisme: atténuation d'une réalité qui pourrait paraître crue, choquante ou pénible. 

@@ -42,6 +42,26 @@ Hyperbole:
 - Il s'agit d'une exagération. Elle est caractérisée par l'emploi de termes excessifs
 Antithèse:
 - Oppose deux mots ou deux groupes de mots qui renvoient à des réalités opposées ces idées opposées doivent se retrouver dasn une même phrase ou dans des phrase 
-Oxymore: 
+ : 
 - Consiste à aller deux mots ayant un sens contradictoire. Ces deux mots proviennent généralement de classes différentes. 
 Euphémisme: atténuation d'une réalité qui pourrait paraître crue, choquante ou pénible. 
+
+Gradation: énumération organisée selon un ordre ascendant ou descendant. Il y a une progression dans les termes énumérés 
+
+Pléonasme: juxtaposition de mots ont la même sens
+
+Périphrase: consiste à employer plusieurs mots au lieu d'un seul pour désigner une réalité. 
+
+Temps de verbe
+Temps passés (imparfait, passé composé, passé simple)
+
+La polysémie:
+
+
+Niveau de langue
+	Niveau litéraire
+	Niveau correct
+	Niveau familer
+	Niveau populaire
+
+Il fait froid, il fait très froid, il fait frette

@@ -3,5 +3,4 @@
 [homework](obsidian://open?vault=Obsidian%20Vault&file=math%2Fhomework)
 
 
-[[philisophie/class-1]]
 

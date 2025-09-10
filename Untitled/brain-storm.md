@@ -1,0 +1,1 @@
+What are the different types of censorship and in what ways do they affect us? 

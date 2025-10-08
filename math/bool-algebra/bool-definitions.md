@@ -26,3 +26,17 @@ Biconditionnelle <=>
 Tautologie: toujours vrais 
 
 Contradiction: toujours faux 
+
+
+| Loi                       | Formule 1 ($\lor$)                                      | Formule 2 ($\land$)                                     |
+| ------------------------- | ------------------------------------------------------- | ------------------------------------------------------- |
+| Idempotence               | $p \lor p = p$                                          | $p \land p = p$                                         |
+| Commutativité             | $p \lor q = q \lor p$                                   | $p \land q = q \land p$                                 |
+| Associativité             | $(p \lor q) \lor r = p \lor (q \lor r)$                 | $(p \land q) \land r = p \land (q \land r)$             |
+| Distributivité            | $p \land (q \lor r) = (p \land q) \lor (p \land r)$     | $p \lor (q \land r) = (p \lor q) \land (p \lor r)$      |
+| Identité                  | $p \lor 1 = 1,\; p \lor 0 = p$                          | $p \land 1 = p,\; p \land 0 = 0$                        |
+| Complémentarité           | $p \lor \overline{p}  = 1$                              | $p \land \overline{p} = 0$                              |
+| Involution                | $\overline{\overline{p}} = p$                           |                                                         |
+| Lois de De Morgan         | $\overline{p \lor q} = \overline{p} \land \overline{q}$ | $\overline{p \land q} = \overline{p} \lor \overline{q}$ |
+| Négation de l’implication | $\overline{p \Rightarrow q} = p \land \overline{q}$     |                                                         |
+

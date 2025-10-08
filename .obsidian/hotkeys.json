@@ -116,5 +116,14 @@
       "modifiers": [],
       "key": "F10"
     }
+  ],
+  "window:zoom-in": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "="
+    }
   ]
 }

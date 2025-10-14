@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "math/bool-algebra/bool-definitions.md",
+                "file": "french/Renaissance.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "bool-definitions"
+              "title": "Renaissance"
             }
           }
         ],
@@ -187,14 +187,23 @@
               "icon": "lucide-ghost",
               "title": "mermaid-toolbar-view"
             }
+          },
+          {
+            "id": "6dc69bb54efed51f",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -207,11 +216,14 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "mermaid-tools:Open Mermaid Toolbar": false
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "fde86bec5d101b8c",
   "lastOpenFiles": [
+    "philisophie/platon.md",
+    "math/bool-algebra/bool-definitions.md",
     "math/bool-algebra/bool-exemples.md",
     "math/bool-algebra/bool-formule.md",
     "math/table-of-content.md",
@@ -219,9 +231,7 @@
     "french/class-0.md",
     "french/class-1.md",
     "french/Renaissance.md",
-    "philisophie/platon.md",
     "philisophie/class-0.md",
-    "math/bool-algebra/bool-definitions.md",
     "french/analyse.md",
     "philisophie/classs-8.md",
     "philisophie/class-7.md",

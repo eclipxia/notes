@@ -38,3 +38,9 @@ Vers le théâtre de la Renaissance
 - Théâtre peu présent au Moyen Âge 
 - Trace d'un théâtre religieux en Angleterre à partir de la fin du $X^e$ siècle
 - Transition vers 
+
+
+Shakespear (1564-1616)
+Naissance le 22 ou 23 avril 1564 à Stratfrord-upon-Avon
+Parent de petite bourgeoisie
+Il fessait beaucoup d'argent 

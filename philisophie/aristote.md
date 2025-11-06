@@ -39,6 +39,11 @@ Deux tendance philosophiques bien différentes
 	-Le plaisir: opinion de la foule.
 	-Les honneurs: opinion des gens cultivés
 	-La vie contemplative: la meilleure façon de vivre 
+- Le bien suprême, pour l'humain c'est le bonheur / bien-être
+- Pour trouver le bonheur il faut déterminer son télos, la sorte de chose qu'il est
+- Qu'est-ce qui distingue l'être humain de tout autre être 
+	-La raison/rationalité
+- P.66
 ## Critique de l'approche platonicienne 
 - Le but n'est pas de définir le bien en soi. Le but de l'éthique est de vivre bien. 
   **Hérarchie du bien (p.63)**
